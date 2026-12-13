@@ -1,6 +1,6 @@
 {
-  "last_check_utc": "2026-12-12 21:21:32 UTC",
-  "count": 18,
+  "last_check_utc": "2026-12-13 09:22:17 UTC",
+  "count": 19,
   "movies": [
     {
       "title": "Avengers: Doomsday",
@@ -21,6 +21,10 @@
     {
       "title": "Maserati: The Brothers",
       "url": "https://district5.scenecinemas.com/movie-details/maserati-the-brothers.html"
+    },
+    {
+      "title": "Dune: Part Two (Re-Release)",
+      "url": "https://district5.scenecinemas.com/movie-details/dune-part-two-re-release.html"
     },
     {
       "title": "Dune: Part One (Re-Release)",
