@@ -1,6 +1,6 @@
 {
-  "last_check_utc": "2026-12-15 13:35:36 UTC",
-  "count": 19,
+  "last_check_utc": "2026-12-16 06:51:39 UTC",
+  "count": 9,
   "movies": [
     {
       "title": "Avengers: Doomsday",
@@ -19,64 +19,24 @@
       "url": "https://district5.scenecinemas.com/movie-details/wala-kan-ala-albal.html"
     },
     {
-      "title": "Maserati: The Brothers",
-      "url": "https://district5.scenecinemas.com/movie-details/maserati-the-brothers.html"
-    },
-    {
-      "title": "Dune: Part Two (Re-Release)",
-      "url": "https://district5.scenecinemas.com/movie-details/dune-part-two-re-release.html"
-    },
-    {
-      "title": "Dune: Part One (Re-Release)",
-      "url": "https://district5.scenecinemas.com/movie-details/dune-part-one-re-release.html"
-    },
-    {
-      "title": "Violent Night 2",
-      "url": "https://district5.scenecinemas.com/movie-details/violent-night-2.html"
-    },
-    {
-      "title": "Spider-Man: (Brand New) Brand New Day",
-      "url": "https://district5.scenecinemas.com/movie-details/spider-man-brand-new-brand-new-day.html"
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "url": "https://district5.scenecinemas.com/movie-details/the-hunger-games-sunrise-on-the-reaping.html"
     },
     {
       "title": "Hexed",
       "url": "https://district5.scenecinemas.com/movie-details/hexed.html"
     },
     {
-      "title": "You Can See Everything",
-      "url": "https://district5.scenecinemas.com/movie-details/you-can-see-everything.html"
-    },
-    {
       "title": "Focker In-Law",
       "url": "https://district5.scenecinemas.com/movie-details/focker-in-law.html"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "url": "https://district5.scenecinemas.com/movie-details/the-hunger-games-sunrise-on-the-reaping.html"
-    },
-    {
-      "title": "I Play Rocky",
-      "url": "https://district5.scenecinemas.com/movie-details/i-play-rocky.html"
     },
     {
       "title": "Ebenezer",
       "url": "https://district5.scenecinemas.com/movie-details/ebenezer.html"
     },
     {
-      "title": "The Cat In The Hat",
-      "url": "https://district5.scenecinemas.com/movie-details/the-cat-in-the-hat.html"
-    },
-    {
-      "title": "Clayface",
-      "url": "https://district5.scenecinemas.com/movie-details/clayface.html"
-    },
-    {
       "title": "Matloub Aelyan",
       "url": "https://district5.scenecinemas.com/movie-details/matloub-aelyan.html"
-    },
-    {
-      "title": "The Odyssey",
-      "url": "https://district5.scenecinemas.com/movie-details/the-odyssey.html"
     }
   ]
 }
