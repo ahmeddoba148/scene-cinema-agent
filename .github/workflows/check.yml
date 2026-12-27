@@ -1,9 +1,7 @@
 name: Scene Cinema Checker
 
 on:
-  schedule:
-    - cron: "0 */2 * * *"
-
+  # Scheduled checks paused at owner request.
   workflow_dispatch:
 
 permissions:
@@ -11,6 +9,8 @@ permissions:
 
 jobs:
   check-booking:
+    # Keep the checker paused even if manually dispatched.
+    if: ${{ false }}
     runs-on: ubuntu-latest
 
     steps:
